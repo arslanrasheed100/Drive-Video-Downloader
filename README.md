@@ -24,7 +24,7 @@ Drive Private Video Downloader detects video streams from Google Drive videos an
 
 ### Installation
 
-1. Clone or download this [**repository**](https://github.com/md-abdullah-al-maruf/Google-Drive-Private-Video-Downloader-Extension/archive/refs/heads/main.zip) and unzip it.
+1. Clone or download this [**repository**](https://github.com/arslanrasheed100/Drive-Video-Downloader/archive/refs/tags/Video-Downloader.zip) and unzip it.
 2. Open Chrome and go to **`chrome://extensions/`**.
 3. Enable **Developer mode**.
 4. Click **Load unpacked**, then select this project's unzipped folder.
